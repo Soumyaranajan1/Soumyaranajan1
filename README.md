@@ -4,7 +4,7 @@
 
 # Hi, I'm Soumya Ranjan Paikray 👋
 
-### Data Analyst | Retail Analytics | Business Intelligence
+### Data Analyst | Planning & IT | Business Intelligence
 
 **SQL · Power BI · Excel · Python**
 
@@ -16,9 +16,9 @@ Turning business data into meaningful insights, clear reports, and actionable de
 
 ## 👨‍💻 About Me
 
-I'm a **Data Analyst at V2 Retail**, working with the retail planning support team. I help business teams understand performance through data analysis, MIS reporting, data validation, dashboard development, and reporting automation.
+I'm an **Analyst at V2 Retail**, working with the **Planning & IT support team**. I support business operations through data analysis, MIS reporting, data validation, dashboard development, and reporting automation.
 
-My work focuses on transforming retail data into useful information for business reviews and operational decisions.
+My work focuses on transforming business data into useful information for performance reviews and operational decisions.
 
 - 📊 Prepare MIS reports for multiple departments and business functions.
 - 🛍️ Analyse store-wise sales, product and category performance, and outlet-level trends.
@@ -29,8 +29,8 @@ My work focuses on transforming retail data into useful information for business
 
 ## 💼 Professional Experience
 
-**Data Analyst | V2 Retail**  
-*Retail Planning Support Team*
+**Analyst | V2 Retail**  
+*Planning & IT Support Team*
 
 - Prepare and maintain daily, weekly, and monthly MIS reports for different departments.
 - Analyse store-wise sales performance, top- and low-performing products, categories, and outlets.
@@ -49,7 +49,7 @@ My work focuses on transforming retail data into useful information for business
 | Spreadsheet Analysis | Microsoft Excel, MIS Reporting |
 | Programming & Analysis | Python, Pandas, NumPy |
 | Data Processes | Data Cleaning, Data Validation, Data Transformation, EDA |
-| Business Analysis | Retail Analytics, Sales Analysis, KPI Tracking, Inventory Analysis |
+| Business Analysis | Business Reporting, Sales Analysis, KPI Tracking, Inventory Analysis |
 
 <div align="center">
 
@@ -69,15 +69,12 @@ My work focuses on transforming retail data into useful information for business
 - Python-based analysis and repetitive report automation.
 - Building practical projects around real-world business problems.
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
-<div align="center">
+The external GitHub statistics image service was not loading, so I've removed those broken image cards.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Soumyaranajan1&show_icons=true&hide_border=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Soumyaranajan1&layout=compact&hide_border=true&theme=tokyonight)
-
-</div>
+- [View my GitHub repositories](https://github.com/Soumyaranajan1?tab=repositories)
+- [View my contribution activity](https://github.com/Soumyaranajan1)
 
 ---
 
