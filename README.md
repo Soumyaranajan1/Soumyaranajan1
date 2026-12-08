@@ -1,8 +1,4 @@
-<!--
-  GitHub Portfolio | Soumya Ranjan Paikray
-  To show this README directly on your GitHub profile, the repository name
-  must exactly match your username: Soumyaranajan1.
--->
+<!-- Profile README | Soumya Ranjan Paikray -->
 
 <div align="center">
 
@@ -10,10 +6,11 @@
 
 ### Data Analyst | Retail Analytics | Business Intelligence
 
-Turning business data into clear insights, reliable reports, and actionable decisions.
+**SQL · Power BI · Excel · Python**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soumyaranajan1)
+Turning business data into meaningful insights, clear reports, and actionable decisions.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/Soumyaranajan1)
 
 </div>
 
@@ -21,55 +18,78 @@ Turning business data into clear insights, reliable reports, and actionable deci
 
 ## 👨‍💻 About Me
 
-I'm a Data Analyst working in the retail domain at **V2 Retail**, supporting retail planning and business teams through data analysis, MIS reporting, dashboard development, and process automation.
+I'm a **Data Analyst at V2 Retail**, working with the retail planning support team. I help business teams understand performance through data analysis, MIS reporting, data validation, dashboard development, and reporting automation.
 
-I work with business data to monitor performance, identify trends, validate data accuracy, and make reporting more efficient. I'm particularly interested in retail analytics, business intelligence, and data-driven decision-making.
+My work focuses on transforming retail data into useful information for business reviews and operational decisions.
 
-- 📊 Preparing and maintaining MIS reports for business functions and departments.
-- 🛍️ Analysing store-wise sales, product performance, categories, and business KPIs.
-- 📈 Building and improving Power BI dashboards and Excel reports.
-- 🧮 Using SQL for data extraction, validation, and analysis.
-- 🐍 Applying Python for data cleaning, transformation, exploratory analysis, and automation.
-- 🌱 Continuously improving my skills in analytics, BI, and business problem-solving.
-
-## 🧰 Technical Skills
-
-| Area | Tools & Skills |
-|---|---|
-| Data Analysis | SQL, Python, Excel |
-| Business Intelligence | Power BI, DAX, Dashboard Development |
-| Databases | MySQL, SQL Server |
-| Python Libraries | Pandas, NumPy, Matplotlib |
-| Reporting | MIS Reporting, KPI Tracking, Sales Analysis |
-| Core Skills | Data Cleaning, Data Validation, EDA, Automation |
+- 📊 Prepare MIS reports for multiple departments and business functions.
+- 🛍️ Analyse store-wise sales, product and category performance, and outlet-level trends.
+- 📈 Build and automate Power BI reports and Excel dashboards.
+- 🧮 Use SQL for data extraction, validation, and analysis.
+- 🐍 Use Python for data cleaning, transformation, exploratory analysis, and advanced analysis.
+- 🎯 Interested in Data Analyst, Business Analyst, and BI Analyst opportunities.
 
 ## 💼 Professional Experience
 
-**Data Analyst — V2 Retail**  
-*Retail Planning Support*
+**Data Analyst | V2 Retail**  
+*Retail Planning Support Team*
 
-- Prepare daily, weekly, and monthly MIS reports to support business and operational teams.
-- Analyse store-wise sales, product/category performance, and business trends.
-- Develop and maintain Excel reports and Power BI dashboards for KPI monitoring and performance tracking.
-- Perform SQL-based data checks and validation to improve reporting accuracy.
-- Use Python for data processing, exploratory analysis, and reporting automation.
-- Support business reviews with structured insights and reliable reporting.
+- Prepare and maintain daily, weekly, and monthly MIS reports for different departments.
+- Analyse store-wise sales performance, top- and low-performing products, categories, and outlets.
+- Develop Power BI dashboards and Excel reports to monitor sales KPIs, target achievement, inventory, and product performance.
+- Perform SQL-based data validation and reconciliation to improve reporting accuracy.
+- Apply Python for data cleaning, transformation, exploratory data analysis, and advanced business analysis.
+- Improve recurring reporting workflows through automation and structured data processes.
+- Support business teams with performance summaries and data-backed insights.
 
-## 🚀 Projects
+## 🧰 Technical Skills
 
-Here are some of my analytics projects:
+| Category | Skills & Tools |
+|---|---|
+| Querying & Databases | SQL, SQL Server, MySQL |
+| Business Intelligence | Power BI, DAX, Dashboard Development |
+| Spreadsheet Analysis | Microsoft Excel, MIS Reporting |
+| Programming & Analysis | Python, Pandas, NumPy |
+| Data Processes | Data Cleaning, Data Validation, Data Transformation, EDA |
+| Business Analysis | Retail Analytics, Sales Analysis, KPI Tracking, Inventory Analysis |
 
-| Project | Focus | Tools |
-|---|---|---|
-| [Power BI Sales Dashboard](https://github.com/Soumyaranajan1/POWERBI-SALES-DASHBOARD-PROJECT) | Sales performance and KPI reporting | Power BI |
-| [Excel Data Analysis](https://github.com/Soumyaranajan1/Excel-Data-Analysis) | Data cleaning, analysis, and reporting | Excel |
-| [Python Data Analysis](https://github.com/Soumyaranajan1/Python-Data-Analysis) | Data analysis and manipulation | Python |
-| [SQL & Python Projects](https://github.com/Soumyaranajan1/sql-python-projects) | Querying and analysis practice | SQL, Python |
-| [COVID Analysis — Power BI](https://github.com/Soumyaranajan1/COVID-Analysis-Powerbi-Project) | Public health data analysis | Power BI |
-| [AdventureWorks Executive Dashboard](https://github.com/Soumyaranajan1/Power-BI-Executive-Sales-Dashboard-AdventureWorks) | Executive sales reporting | Power BI |
-| [Adidas Sales Analysis](https://github.com/Soumyaranajan1/Adidas-Sales-Analysis) | Sales trends and performance analysis | Analytics |
-| [Weather Prediction](https://github.com/Soumyaranajan1/Weather-Prediction) | Weather data and prediction | Python |
-| [Predictive Maintenance Model](https://github.com/Soumyaranajan1/Predictive-Maintenance-Model) | Predictive modelling | Python |
+<div align="center">
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+</div>
+
+## 🚀 Featured Projects
+
+### 📊 Power BI & Business Intelligence
+
+- [Power BI Sales Dashboard](https://github.com/Soumyaranajan1/POWERBI-SALES-DASHBOARD-PROJECT) — Sales performance analysis and dashboard reporting.
+- [AdventureWorks Executive Sales Dashboard](https://github.com/Soumyaranajan1/Power-BI-Executive-Sales-Dashboard-AdventureWorks) — Executive sales insights and KPI visualisation.
+- [COVID-19 Analysis — Power BI](https://github.com/Soumyaranajan1/COVID-Analysis-Powerbi-Project) — Analysis and visualisation of COVID-19 data.
+
+### 📈 Excel, SQL & Python
+
+- [Excel Data Analysis](https://github.com/Soumyaranajan1/Excel-Data-Analysis) — Spreadsheet-based data analysis and reporting.
+- [Python Data Analysis](https://github.com/Soumyaranajan1/Python-Data-Analysis) — Python-based data analysis and manipulation.
+- [SQL & Python Projects](https://github.com/Soumyaranajan1/sql-python-projects) — SQL querying and Python practice projects.
+- [Adidas Sales Analysis](https://github.com/Soumyaranajan1/Adidas-Sales-Analysis) — Retail sales trends and performance analysis.
+
+### 🔎 Other Projects
+
+- [Weather Prediction](https://github.com/Soumyaranajan1/Weather-Prediction)
+- [Predictive Maintenance Model](https://github.com/Soumyaranajan1/Predictive-Maintenance-Model)
+
+## 📌 Currently Focusing On
+
+- Advanced SQL queries and business data analysis.
+- Power BI dashboards, DAX, and KPI reporting.
+- Python-based analysis and repetitive report automation.
+- Building practical projects around real-world business problems.
 
 ## 📊 GitHub Statistics
 
@@ -79,17 +99,15 @@ Here are some of my analytics projects:
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Soumyaranajan1&layout=compact&hide_border=true&theme=tokyonight)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Soumyaranajan1&theme=tokyonight&hide_border=true)
-
 </div>
 
 ---
 
 <div align="center">
 
-### 📫 Let's Connect
+### 🤝 Let's Connect
 
-**Open to opportunities in Data Analytics, MIS Reporting, and Business Intelligence.**
+**Open to connecting with data professionals and exploring opportunities in Data Analytics, MIS Reporting, and Business Intelligence.**
 
 Thanks for visiting my profile! ⭐
 
