@@ -10,6 +10,8 @@
 
 Turning business data into meaningful insights, clear reports, and actionable decisions.
 
+[![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-Visit_Website-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white)](https://soumyaranajan1.github.io/)
+
 </div>
 
 ---
@@ -81,6 +83,8 @@ My work focuses on transforming business data into useful information for perfor
 ### 🤝 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soumyaranjan-paikray/)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://soumyaranajan1.github.io/)
 
 **Open to connecting with data professionals and exploring opportunities in Data Analytics, MIS Reporting, and Business Intelligence.**
 
