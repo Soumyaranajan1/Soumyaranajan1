@@ -71,8 +71,6 @@ My work focuses on transforming business data into useful information for perfor
 
 ## 📊 GitHub Activity
 
-The external GitHub statistics image service was not loading, so I've removed those broken image cards.
-
 - [View my GitHub repositories](https://github.com/Soumyaranajan1?tab=repositories)
 - [View my contribution activity](https://github.com/Soumyaranajan1)
 
@@ -81,6 +79,8 @@ The external GitHub statistics image service was not loading, so I've removed th
 <div align="center">
 
 ### 🤝 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soumyaranjan-paikray/)
 
 **Open to connecting with data professionals and exploring opportunities in Data Analytics, MIS Reporting, and Business Intelligence.**
 
