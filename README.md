@@ -10,8 +10,6 @@
 
 Turning business data into meaningful insights, clear reports, and actionable decisions.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/Soumyaranajan1)
-
 </div>
 
 ---
@@ -63,26 +61,6 @@ My work focuses on transforming retail data into useful information for business
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
 </div>
-
-## 🚀 Featured Projects
-
-### 📊 Power BI & Business Intelligence
-
-- [Power BI Sales Dashboard](https://github.com/Soumyaranajan1/POWERBI-SALES-DASHBOARD-PROJECT) — Sales performance analysis and dashboard reporting.
-- [AdventureWorks Executive Sales Dashboard](https://github.com/Soumyaranajan1/Power-BI-Executive-Sales-Dashboard-AdventureWorks) — Executive sales insights and KPI visualisation.
-- [COVID-19 Analysis — Power BI](https://github.com/Soumyaranajan1/COVID-Analysis-Powerbi-Project) — Analysis and visualisation of COVID-19 data.
-
-### 📈 Excel, SQL & Python
-
-- [Excel Data Analysis](https://github.com/Soumyaranajan1/Excel-Data-Analysis) — Spreadsheet-based data analysis and reporting.
-- [Python Data Analysis](https://github.com/Soumyaranajan1/Python-Data-Analysis) — Python-based data analysis and manipulation.
-- [SQL & Python Projects](https://github.com/Soumyaranajan1/sql-python-projects) — SQL querying and Python practice projects.
-- [Adidas Sales Analysis](https://github.com/Soumyaranajan1/Adidas-Sales-Analysis) — Retail sales trends and performance analysis.
-
-### 🔎 Other Projects
-
-- [Weather Prediction](https://github.com/Soumyaranajan1/Weather-Prediction)
-- [Predictive Maintenance Model](https://github.com/Soumyaranajan1/Predictive-Maintenance-Model)
 
 ## 📌 Currently Focusing On
 
